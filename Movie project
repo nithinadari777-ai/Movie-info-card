@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Program</title>
+
+    <style>
+        body {
+            background-color: aqua;
+            font-family: Arial, sans-serif;
+        }
+
+        img {
+            float: right;
+            width: 350px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>777 CHARLIE</h1>
+
+    <img src="https://upload.wikimedia.org/wikipedia/en/6/6b/777_Charlie_poster.jpg">
+
+    <button>Drama</button>
+    <button>Adventure</button>
+    <button>Comedy</button>
+    <button>Kannada</button>
+
+    <p>
+        777 Charlie is a 2022 Indian Kannada-language adventure drama film written and directed by Kiranraj K. 
+        and produced by Paramvah Studios.
+    </p>
+
+    <h3>Director</h3>
+    <a href="https://www.imdb.com/name/nm7882203/">Kiranraj K</a>
+
+    <h3>Writers</h3>
+    <a href="https://www.imdb.com/name/nm7882203/">Kiranraj K</a>,
+    <a href="#">K.N. Vijaykumar</a>,
+    <a href="#">Satheesh Muthukulam</a>
+
+    <h3>Stars</h3>
+    <a href="https://www.imdb.com/name/nm5756214/">Rakshit Shetty</a>,
+    <a href="#">Charlie</a>,
+    <a href="#">Sangeetha Sringeri</a>
+
+</body>
+</html>
